@@ -44,7 +44,7 @@
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/yanjigb">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=yanjigb&count_private=true&show_icons=true&theme=nightowl" alt="GitHub Stats" />
+          <img align="center" src="https://assets.tryhackme.com/room-badges/7f5237392ac8208e6607a43a64519523.png" alt="GitHub Stats" />
         </a>
       </p>
     </td>
