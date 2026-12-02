@@ -9,7 +9,7 @@
 <img src="https://komarev.com/ghpvc/?username=yanjigb&color=blue">
 
 <!--Start Intro-->               
-<p align="left">I am a Web Developer switching to Red Team Operator. </p>
+<p align="left">Red Team Operator. </p>
 
 - ✨ Student of life :)
 - 🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
